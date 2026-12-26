@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/gateway/">
+    <Project Path="src/gateway/ClaimPilot.Gateway.csproj" />
+  </Folder>
+</Solution>
