@@ -1,0 +1,6 @@
+@ClaimPilot.CoreApi_HostAddress = http://localhost:5206
+
+GET {{ClaimPilot.CoreApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

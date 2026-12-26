@@ -1,5 +1,8 @@
 <Solution>
   <Folder Name="/src/" />
+  <Folder Name="/src/core-api/">
+    <Project Path="src/core-api/ClaimPilot.CoreApi.csproj" />
+  </Folder>
   <Folder Name="/src/gateway/">
     <Project Path="src/gateway/ClaimPilot.Gateway.csproj" />
   </Folder>
