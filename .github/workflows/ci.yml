@@ -19,10 +19,10 @@ jobs:
           dotnet-version: "10.0.x"
 
       - name: Restore
-        run: dotnet restore ClaimPilot.sln
+        run: dotnet restore ClaimPilot.slnx
 
       - name: Build
-        run: dotnet build ClaimPilot.sln --no-restore --configuration Release
+        run: dotnet build ClaimPilot.slnx --no-restore --configuration Release
 
   python:
     name: Python Lint & Format
